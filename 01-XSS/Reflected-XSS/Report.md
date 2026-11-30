@@ -1,7 +1,6 @@
 Reflected Cross-Site Scripting (XSS)
 
 Security Assessment Report
-
 ---
 
 1. Vulnerability Details
