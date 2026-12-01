@@ -179,7 +179,7 @@ Evidence 1 — Lab Completion
 
 Description: Screenshot showing the successful completion message for the assigned PortSwigger lab.
 
-"Lab Completion Evidence" (Evidence/01-Lab-Success.png)
+"Lab Completion Evidence" ![01-Lab-Success.png](Evidence/01-Lab-Success.png)
 
 ---
 
@@ -187,7 +187,7 @@ Evidence 2 — JavaScript Execution
 
 Description: Screenshot demonstrating the execution of the injected JavaScript payload and the resulting alert dialog.
 
-"JavaScript Execution Evidence" (Evidence/02-XSS-Execution.png)
+"JavaScript Execution Evidence" ![02-XSS-Execution.png](Evidence/02-XSS-Execution.png)
 
 ---
 
@@ -195,7 +195,7 @@ Evidence 3 — Reflected Input
 
 Description: Screenshot showing the supplied input reflected within the application's HTML response.
 
-"Reflected Input Evidence" (Evidence/03-Reflected-Input.png)
+"Reflected Input Evidence" ![03-Reflected-Input.png](Evidence/03-Reflected-Input.png)
 
 ---
 
